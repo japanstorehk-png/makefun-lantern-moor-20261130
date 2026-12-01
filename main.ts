@@ -23,6 +23,9 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 // This entrypoint copies that game and its official screenshots into the grader output
 // Official shots live beside this file under screenshots/
 // The grader reads dossier.json written from those copies
+// Entry point for the application
+// Entry point for the application
+// Application configuration setup
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
